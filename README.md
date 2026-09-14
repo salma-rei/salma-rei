@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'M Varel Hapita salma</h1>
+<h1 align="center">Hi 👋, I'M Salma</h1>
 <h3 align="center">Undergraduate Informatics Student at Jenderal Soedirman University</h3>
 
 - 🌱 I’m currently learning **C++, C and Python**
